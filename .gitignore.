@@ -1,0 +1,20 @@
+
+# Arquivos Java
+*.jar
+
+# Mundo e dados
+server/world/
+server/world_nether/
+server/world_the_end/
+
+# Arquivos temporários
+server/logs/
+server/crash-reports/
+server/libraries/
+server/versions/
+
+# Configurações locais
+server/eula.txt
+server/user_jvm_args.txt
+server/ops.json
+server/whitelist.json
