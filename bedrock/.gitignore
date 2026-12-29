@@ -1,0 +1,8 @@
+# Dados privados e grandes arquivos do mundo
+.env
+data/
+*.log
+*.zip
+*.mcworld
+*.mcpack
+*.mcaddon
