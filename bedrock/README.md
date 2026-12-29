@@ -14,12 +14,9 @@ A opção gratuita mais próxima do objetivo 24/7 é uma VM Ampere A1 Always Fre
 
 ## Rede Bedrock atual
 
-Para BDS 1.26.50+ com NetherNet:
-- TCP 19132: sinalização.
-- UDP 19140-19147: tráfego de jogo, até oito conexões simultâneas nesse intervalo.
-- Não encaminhe UDP 19132 como se fosse RakNet; este projeto usa NetherNet.
+Para BDS 26.70+ com NetherNet, o servidor usa por padrão a porta compartilhada configurada em server-port para sinalização TCP e tráfego UDP. Este projeto publica TCP 19132 e UDP 19132. A versão atual do BDS também permite anunciar endereços públicos e mapeamentos quando uma rede realmente exige isso; não fixamos uma faixa UDP extra sem necessidade.
 
-Abra essas portas no firewall da VM e nas regras de entrada da VCN da Oracle. O SERVER_UDP_PORTS usa o marcador <public_ip> da imagem para anunciar o IP público.
+Abra TCP 19132 e UDP 19132 no firewall da VM e nas regras de entrada da VCN da Oracle.
 
 ## Preparar
 1. Clone este repositório numa VM Ubuntu 24.04 x86-64 ou ARM64.
