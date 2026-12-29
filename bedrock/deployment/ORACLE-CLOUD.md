@@ -23,20 +23,14 @@ Se o firewall UFW estiver ativo dentro do Ubuntu, permita as mesmas portas:
 Não abra portas administrativas como SSH para a internet inteira; restrinja o acesso administrativo ao IP do responsável.
 
 ## Instalar o projeto
-Conecte-se à VM por SSH e execute:
+Conecte-se à VM por SSH e execute o script de instalação:
 
-    git clone https://github.com/dexterzeus30-ship-it/servezin.git
-    cd serv ezin/bedrock
+    curl -fsSL https://raw.githubusercontent.com/dexterzeus30-ship-it/servezin/main/bedrock/scripts/install-ubuntu.sh -o /tmp/install-bedrock.sh
+    bash /tmp/install-bedrock.sh
 
-Corrija o espaço do comando acima: o diretório clonado chama-se serv ezin apenas se renomeado. O caminho correto sem renomear é:
+O script instala Docker e Git, clona o repositório em /opt/servezin e cria o arquivo /opt/servezin/bedrock/.env.
 
-    cd /opt/servezin/bedrock
-
-Para instalação automática de Docker e clone em /opt/servezin, use:
-
-    bash <(curl -fsSL https://raw.githubusercontent.com/dexterzeus30-ship-it/servezin/main/bedrock/scripts/install-ubuntu.sh)
-
-Depois edite /opt/servezin/bedrock/.env e substitua COLOQUE_SEU_GAMERTAG_AQUI pelo gamertag Xbox exato dos jogadores autorizados, separados por vírgula. Não envie esse arquivo ao GitHub.
+Edite esse arquivo e substitua COLOQUE_SEU_GAMERTAG_AQUI pelo gamertag Xbox exato dos jogadores autorizados, separados por vírgula. Não envie esse arquivo ao GitHub.
 
 Inicie:
 
@@ -48,4 +42,4 @@ Inicie:
 No Minecraft Bedrock, adicione o IPv4 público da VM e a porta 19132. Os clientes precisam estar numa versão compatível com a versão estável do servidor.
 
 ## Limitações do plano gratuito
-A Oracle pode recuperar VMs Always Free consideradas inativas. Capacidade Ampere também pode estar indisponível na região home. Isso significa que a opção não oferece garantia contratual de 24/7. Faça backups externos periódicos do diretório bedrock/data.
+A Oracle pode recuperar VMs Always Free consideradas inativas. Capacidade Ampere também pode estar indisponível na região home. Isso significa que a opção não oferece garantia contratual de 24/7. Faça backups externos periódicos do diretório /opt/servezin/bedrock/data.
