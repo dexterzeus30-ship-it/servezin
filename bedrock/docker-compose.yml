@@ -1,0 +1,23 @@
+services:
+  bedrock:
+    image: itzg/minecraft-bedrock-server:latest
+    container_name: bedrock-server
+    environment:
+      EULA: "TRUE"
+      SERVER_NAME: ${SERVER_NAME:-Servidor Bedrock}
+      GAMEMODE: ${GAMEMODE:-survival}
+      DIFFICULTY: ${DIFFICULTY:-normal}
+      MAX_PLAYERS: ${MAX_PLAYERS:-10}
+      ONLINE_MODE: ${ONLINE_MODE:-true}
+      ALLOW_CHEATS: ${ALLOW_CHEATS:-false}
+      VIEW_DISTANCE: ${VIEW_DISTANCE:-8}
+      TICK_DISTANCE: ${TICK_DISTANCE:-4}
+      LEVEL_NAME: ${LEVEL_NAME:-Bedrock level}
+      VERSION: ${VERSION:-LATEST}
+    ports:
+      - "${BEDROCK_PORT:-19132}:19132/udp"
+    volumes:
+      - ./data:/data
+    stdin_open: true
+    tty: true
+    restart: unless-stopped
