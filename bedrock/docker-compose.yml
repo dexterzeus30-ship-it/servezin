@@ -16,11 +16,10 @@ services:
       TICK_DISTANCE: ${TICK_DISTANCE:-4}
       LEVEL_NAME: ${LEVEL_NAME:-Bedrock level}
       TRANSPORT: "nethernet"
-      SERVER_UDP_PORTS: "<public_ip>:19140-19147:19140-19147"
       VERSION: ${VERSION:-LATEST}
     ports:
       - "${BEDROCK_PORT:-19132}:19132/tcp"
-      - "19140-19147:19140-19147/udp"
+      - "${BEDROCK_PORT:-19132}:19132/udp"
     volumes:
       - ./data:/data
     stdin_open: true
