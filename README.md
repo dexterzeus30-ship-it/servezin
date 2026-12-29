@@ -1,17 +1,18 @@
 # Servidor Minecraft Bedrock
 
-Este repositório contém o projeto Bedrock Dedicated Server (BDS), separado do projeto Java anterior.
+Projeto Bedrock Dedicated Server com Survival, poucos addons e foco em estabilidade.
 
 ## Começar
-Consulte [bedrock/README.md](bedrock/README.md) para instalação, Docker e addons.
+Consulte [bedrock/README.md](bedrock/README.md) e [guia de implantação Oracle Cloud](bedrock/deployment/ORACLE-CLOUD.md).
 
-## Aviso sobre hospedagem
-GitHub é usado para versionar arquivos; não mantém o processo do jogo ligado. O host precisa suportar BDS, persistência de arquivos e o tráfego TCP/UDP exigido pela versão atual.
+## Estado atual
+- [x] Estrutura do projeto no GitHub
+- [x] Docker Compose com NetherNet e portas atuais
+- [x] Configuração inicial de Survival e allowlist
+- [x] Guia e script de preparação Ubuntu
+- [ ] Responsável criar/administrar a conta de hospedagem
+- [ ] Criar VM e abrir portas
+- [ ] Iniciar servidor e testar entrada pelo Minecraft PE
+- [ ] Adicionar e testar addons, um por vez
 
-## Estado
-- [x] Estrutura inicial e configurações Survival
-- [x] Arquivo Docker Compose
-- [x] Pastas e orientações para addons
-- [ ] Escolher host e validar portas/rede
-- [ ] Instalar e testar primeiro Behavior Pack + Resource Pack
-- [ ] Testar entrada pelo Minecraft PE
+O GitHub versiona o projeto, mas não executa o servidor. A VM precisa permanecer ativa para o mundo ficar online.
