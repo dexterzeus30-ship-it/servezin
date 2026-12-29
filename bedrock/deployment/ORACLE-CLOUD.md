@@ -35,8 +35,8 @@ Edite esse arquivo e substitua COLOQUE_SEU_GAMERTAG_AQUI pelo gamertag Xbox exat
 Inicie:
 
     cd /opt/servezin/bedrock
-    docker compose up -d
-    docker compose logs -f
+    sudo docker compose up -d
+    sudo docker compose logs -f
 
 ## Conexão
 No Minecraft Bedrock, adicione o IPv4 público da VM e a porta 19132. Os clientes precisam estar numa versão compatível com a versão estável do servidor.
