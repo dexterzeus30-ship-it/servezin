@@ -22,7 +22,7 @@ if [ ! -f .env ]; then
   echo
   echo "Arquivo criado: $REPO_DIR/bedrock/.env"
   echo "Edite ALLOW_LIST_USERS com os gamertags permitidos antes de iniciar."
-  echo "Depois execute: cd $REPO_DIR/bedrock && docker compose up -d"
+  echo "Depois execute: cd $REPO_DIR/bedrock && sudo docker compose up -d"
   exit 0
 fi
 
@@ -31,6 +31,6 @@ if grep -q "COLOQUE_SEU_GAMERTAG_AQUI" .env; then
   exit 1
 fi
 
-docker compose config >/dev/null
-docker compose up -d
-docker compose ps
+sudo docker compose config >/dev/null
+sudo docker compose up -d
+sudo docker compose ps
