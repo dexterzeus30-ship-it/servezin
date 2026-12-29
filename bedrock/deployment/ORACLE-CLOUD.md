@@ -14,11 +14,11 @@ A A1 é ARM64. O container itzg inclui Box64 para executar o BDS x86-64, mas iss
 ## Abrir portas na VCN
 Na regra de entrada da sub-rede/NSG, adicione:
 - TCP 19132, origem restrita aos endereços que você espera quando possível.
-- UDP 19140-19147, origem 0.0.0.0/0 para conexões dos jogadores.
+- UDP 19132, origem 0.0.0.0/0 para conexões dos jogadores.
 
 Se o firewall UFW estiver ativo dentro do Ubuntu, permita as mesmas portas:
 - TCP 19132
-- UDP 19140:19147
+- UDP 19132
 
 Não abra portas administrativas como SSH para a internet inteira; restrinja o acesso administrativo ao IP do responsável.
 
