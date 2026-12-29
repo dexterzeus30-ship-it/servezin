@@ -15,6 +15,7 @@ services:
       LEVEL_NAME: ${LEVEL_NAME:-Bedrock level}
       VERSION: ${VERSION:-LATEST}
     ports:
+      - "${BEDROCK_PORT:-19132}:19132/tcp"
       - "${BEDROCK_PORT:-19132}:19132/udp"
     volumes:
       - ./data:/data
